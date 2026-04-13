@@ -1,0 +1,366 @@
+[
+  {
+    "id": "20953594",
+    "url": "https://rent.591.com.tw/20953594",
+    "price": 10000,
+    "size_ping": 4,
+    "district": "Wenshan",
+    "address": "Roosevelt Rd Sec 6 No. 249, Wenshan, Taipei",
+    "floor": "3F/4F",
+    "building_type": "Townhouse",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Natural gas",
+      "Sofa",
+      "Desk & chairs",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "male_only",
+    "nearest_mrt": "Jingmei",
+    "mrt_distance_m": 269,
+    "included_in_rent": [],
+    "extra_fees": {},
+    "is_direct_owner": true,
+    "notes": [
+      "Males only",
+      "Direct from owner Mr. Su",
+      "No agents"
+    ]
+  },
+  {
+    "id": "20972549",
+    "url": "https://rent.591.com.tw/20972549",
+    "price": 10000,
+    "size_ping": 7,
+    "district": "Wenshan",
+    "address": "Xiuming Rd Sec 1 Ln 79, Wenshan, Taipei",
+    "floor": "1F/2F",
+    "building_type": "Townhouse (shared suite)",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Desk & chairs",
+      "Sofa",
+      "Natural gas",
+      "Cable TV",
+      "Balcony",
+      "Elevator"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "",
+    "mrt_distance_m": 0,
+    "included_in_rent": [
+      "Internet"
+    ],
+    "extra_fees": {
+      "gas_per_person": 200,
+      "water_per_person": 100
+    },
+    "is_direct_owner": false,
+    "notes": [
+      "Agent: Ms. Lin, Fashion Property Management",
+      "Service fee: 0.5 months rent",
+      "Gas NT$200/person/mo, Water NT$100/person/mo",
+      "Requires employment or student ID"
+    ]
+  },
+  {
+    "id": "20977103",
+    "url": "https://rent.591.com.tw/20977103",
+    "price": 11499,
+    "size_ping": 7,
+    "district": "Songshan",
+    "address": "Nanjing East Rd Sec 5 Ln 389, Songshan, Taipei",
+    "floor": "1F/5F",
+    "building_type": "Apartment building",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Natural gas",
+      "Sofa",
+      "Desk & chairs",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "",
+    "mrt_distance_m": 0,
+    "included_in_rent": [
+      "Water",
+      "Cable TV",
+      "Internet"
+    ],
+    "extra_fees": {
+      "management": 500
+    },
+    "is_direct_owner": false,
+    "notes": [
+      "Agent: Shao, Jiale Asset Management",
+      "Management fee NT$500/mo on top of rent"
+    ]
+  },
+  {
+    "id": "21042416",
+    "url": "https://rent.591.com.tw/21042416",
+    "price": 16800,
+    "size_ping": 7,
+    "district": "Da'an",
+    "address": "Yunhe St, Da'an District, Taipei",
+    "floor": "4F/4F",
+    "building_type": "Apartment building",
+    "amenities": [
+      "Bed",
+      "Wardrobe",
+      "Desk & chairs",
+      "Refrigerator",
+      "Air conditioning",
+      "Washing machine",
+      "Water heater",
+      "TV",
+      "Cable TV",
+      "Natural gas",
+      "Sofa",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "Taidian Building Station",
+    "mrt_distance_m": 482,
+    "included_in_rent": [
+      "Internet"
+    ],
+    "extra_fees": {
+      "electricity_per_unit": 5
+    },
+    "is_direct_owner": false,
+    "notes": [
+      "Agent: Ms. Liu, Xinchao Real Estate",
+      "Electricity charged at NT$5/unit",
+      "Da'an district premium location"
+    ]
+  },
+  {
+    "id": "20997364",
+    "url": "https://rent.591.com.tw/20997364",
+    "price": 13000,
+    "size_ping": 6,
+    "district": "Xinyi",
+    "address": "Wuxing St Ln 284, Xinyi District, Taipei",
+    "floor": "1F/5F",
+    "building_type": "Walk-up apartment",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Natural gas",
+      "Sofa",
+      "Desk & chairs",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 6,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "",
+    "mrt_distance_m": 0,
+    "included_in_rent": [],
+    "extra_fees": {},
+    "is_direct_owner": true,
+    "notes": [
+      "Direct from owner Ms. Hsu",
+      "25% off first month if same-day booking (2yr lease)",
+      "Min lease only 6 months (flexible)"
+    ]
+  },
+  {
+    "id": "20945282",
+    "url": "https://rent.591.com.tw/20945282",
+    "price": 12999,
+    "size_ping": 5,
+    "district": "Yonghe",
+    "address": "Fuhe Rd Ln 183, Yonghe District, New Taipei City",
+    "floor": "3-4F/4F",
+    "building_type": "Apartment building",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Natural gas",
+      "Sofa",
+      "Desk & chairs",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": true,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "Yonghe District Office",
+    "mrt_distance_m": 109,
+    "included_in_rent": [
+      "Water",
+      "Cable TV",
+      "Internet"
+    ],
+    "extra_fees": {
+      "electricity_per_unit": 6
+    },
+    "is_direct_owner": false,
+    "notes": [
+      "Agent: Broker Du, Dasantong Real Estate",
+      "Electricity NT$6/unit",
+      "COOKING ALLOWED",
+      "Eligible for rental subsidy program",
+      "Closest MRT of all listings (109m)"
+    ]
+  },
+  {
+    "id": "20991824",
+    "url": "https://rent.591.com.tw/20991824",
+    "price": 9800,
+    "size_ping": 9,
+    "district": "Songshan",
+    "address": "Bade Rd Sec 4 Ln 204, Songshan, Taipei",
+    "floor": "5F/5F",
+    "building_type": "Apartment building",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Natural gas",
+      "Sofa",
+      "Desk & chairs",
+      "Balcony",
+      "Elevator",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": false,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "Bade-East Ningxia",
+    "mrt_distance_m": 39,
+    "included_in_rent": [
+      "Water",
+      "Cable TV"
+    ],
+    "extra_fees": {
+      "gas_monthly": 300
+    },
+    "is_direct_owner": false,
+    "notes": [
+      "Agent: Yang (since 2008)",
+      "Gas NT$300/mo flat",
+      "9 ping for NT$9,800 - exceptional value",
+      "Top floor (5F/5F)",
+      "39m from MRT - practically at the exit"
+    ]
+  },
+  {
+    "id": "20956465",
+    "url": "https://rent.591.com.tw/20956465",
+    "price": 11000,
+    "size_ping": 8,
+    "district": "Xinyi",
+    "address": "Heping East Rd Sec 3, Xinyi, Taipei",
+    "floor": "5F/5F",
+    "building_type": "Walk-up apartment",
+    "amenities": [
+      "Refrigerator",
+      "Washing machine",
+      "TV",
+      "Air conditioning",
+      "Water heater",
+      "Bed",
+      "Wardrobe",
+      "Cable TV",
+      "Internet",
+      "Desk & chairs",
+      "Parking"
+    ],
+    "deposit_months": 2,
+    "min_lease_months": 12,
+    "allows_cooking": true,
+    "allows_pets": false,
+    "gender_restriction": "any",
+    "nearest_mrt": "Linguang",
+    "mrt_distance_m": 33,
+    "included_in_rent": [
+      "Water",
+      "Cable TV",
+      "Internet"
+    ],
+    "extra_fees": {},
+    "is_direct_owner": true,
+    "notes": [
+      "Direct from owner Mr. Tsai",
+      "COOKING ALLOWED",
+      "33m from Linguang MRT - closest of all listings",
+      "Top floor with good ventilation and natural light",
+      "North-facing, south-view"
+    ]
+  }
+]
